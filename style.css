@@ -1,0 +1,141 @@
+:root {
+  --page: #f7f2ec;
+  --ink: #33291f;
+  --ink-2: #6f6154;
+  --hairline: #e3d9cd;
+  --accent: #7a4a1e;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.masthead h1 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: clamp(2rem, 5vw, 2.9rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0 0 14px;
+}
+
+.fact {
+  color: var(--ink-2);
+  font-size: 0.98rem;
+  margin: 0 0 26px;
+}
+
+.intro {
+  font-size: 1.08rem;
+  max-width: 46ch;
+  margin: 0 0 40px;
+}
+
+.hero { margin: 0 0 56px; }
+.hero img { width: 100%; border-radius: 14px; display: block; }
+
+section { margin-bottom: 64px; }
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  border-top: 1px solid var(--hairline);
+  padding-top: 22px;
+  margin: 0 0 18px;
+}
+
+h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: clamp(1.4rem, 3.4vw, 1.8rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0 0 18px;
+}
+
+p { margin: 0 0 16px; }
+
+.facts { margin: 22px 0; border-top: 1px solid var(--hairline); }
+.facts div {
+  display: flex;
+  gap: 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+.facts dt { flex: 0 0 130px; color: var(--ink-2); font-size: 0.92rem; }
+.facts dd { margin: 0; }
+
+.strip {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin: 26px 0 10px;
+  scroll-snap-type: x proximity;
+}
+.strip img {
+  height: 340px;
+  width: auto;
+  border-radius: 12px;
+  display: block;
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+}
+@media (max-width: 600px) {
+  .strip img { height: 260px; }
+}
+
+.caption {
+  color: var(--ink-2);
+  font-size: 0.88rem;
+  margin: 8px 0 0;
+}
+
+video {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin-top: 24px;
+  background: #000;
+}
+
+.jobs { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--hairline); }
+.jobs li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "name years" "detail years";
+  column-gap: 18px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--hairline);
+}
+.job-name { grid-area: name; font-weight: 600; }
+.job-detail { grid-area: detail; color: var(--ink-2); font-size: 0.92rem; }
+.job-years { grid-area: years; color: var(--ink-2); font-size: 0.92rem; white-space: nowrap; }
+
+.bullets { margin: 6px 0 20px; padding-left: 20px; }
+.bullets li { margin-bottom: 8px; }
+
+a { color: var(--accent); }
+.textlink { font-weight: 600; }
+
+.closing {
+  border-top: 1px solid var(--hairline);
+  padding-top: 22px;
+  color: var(--ink-2);
+  font-size: 0.9rem;
+}
